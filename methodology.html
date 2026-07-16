@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bumpwise — How Verdicts Work</title>
+<style>
+  body { font-family: -apple-system, Georgia, serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; color: #36304E; background: #F8F4F9; line-height: 1.6; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  a { color: #7A5FA6; }
+  .callout { background: #fff; border-left: 4px solid #7A5FA6; padding: 12px 16px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>How Bumpwise verdicts work</h1>
+
+<p class="callout"><strong>Bumpwise is an informational tool, not medical advice.</strong> It
+summarizes published guidance from public health authorities so you can have better conversations
+with your own healthcare provider — who always has the final word.</p>
+
+<h2>Where the information comes from</h2>
+<p>Every ingredient and food in the Bumpwise library cites public guidance from these
+organizations — and only these organizations:</p>
+<ul>
+  <li>NHS (UK National Health Service)</li>
+  <li>U.S. Food &amp; Drug Administration (FDA)</li>
+  <li>American College of Obstetricians and Gynecologists (ACOG)</li>
+  <li>U.S. Centers for Disease Control and Prevention (CDC)</li>
+  <li>Mayo Clinic</li>
+  <li>U.S. Environmental Protection Agency (EPA, fish advice)</li>
+</ul>
+<p>Each entry shows its sources with the date we accessed them, plus the date we last reviewed
+the entry. You can tap through to read the original guidance yourself.</p>
+
+<h2>How a scan becomes a verdict</h2>
+<ol>
+  <li><strong>Barcode path:</strong> the barcode is looked up in the public Open Food Facts /
+  Open Beauty Facts databases to fetch the product's ingredient list.</li>
+  <li><strong>Label path:</strong> the camera reads the ingredient panel directly on your device
+  — you see and can correct exactly what was read before any verdict is shown.</li>
+  <li>Each ingredient is matched against the Bumpwise library and rated
+  <em>Avoid</em>, <em>Caution</em>, or <em>No flags</em>, with per-trimester notes where guidance
+  differs by stage.</li>
+  <li>The product verdict reflects the most significant finding. Bumpwise never labels a product
+  "Safe" — the best result is <em>"No flagged ingredients."</em></li>
+</ol>
+
+<h2>Recall flags</h2>
+<p>Barcode-scanned food products are also checked against FDA enforcement reports via
+<a href="https://open.fda.gov/apis/food/enforcement/">openFDA</a>. A match is made on product
+name and brand, so a flag means <em>"may affect"</em> — recalls are lot-specific, and the
+details always lead with the lot codes to check against your package. Two honest limits:
+openFDA doesn't publish cosmetics recalls, so skincare products aren't checked; and the absence
+of a flag is never a promise that no recall exists. Queries contain only product terms — no
+personal data.</p>
+
+<h2>What Bumpwise does when it doesn't know</h2>
+<p>Ingredients that aren't in our library are listed as <em>"not in our library yet"</em> — never
+guessed, never scored. If the camera misreads something ambiguous (for example, text that could
+be two different ingredients), Bumpwise deliberately declines to match it rather than risk a
+wrong answer. The verdict also shows what percentage of the label was recognized.</p>
+
+<h2>What Bumpwise doesn't cover</h2>
+<p>Medications and supplements dosing. For anything medication-related, talk to your pharmacist
+or provider — that's their expertise, and getting it right matters too much.</p>
+
+<h2>Corrections &amp; suggestions</h2>
+<p>Spot something that looks wrong, or scan an ingredient we don't have yet? Every verdict with an
+unrecognized ingredient has a "Suggest these for the library" button, and products we can't find
+have a "Tell us about this product" button — both open a pre-filled email you send from your own
+account (nothing is collected by the app). Or email
+<a href="mailto:enriquebarclayrd@gmail.com">enriquebarclayrd@gmail.com</a> directly. Corrections
+and additions ship in app updates, and every entry's review date is visible in the app.</p>
+</body>
+</html>
